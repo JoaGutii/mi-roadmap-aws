@@ -1,0 +1,593 @@
+# Copyright (C) 2025 wporganic
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: WeddingDir Lite 0.0.6\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/weddingdir-lite\n"
+"POT-Creation-Date: 2025-06-05 22:11:12+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2025-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+
+#: functions.php:525
+msgid "Primary Widget Area"
+msgstr ""
+
+#: functions.php:529
+msgid "Add widgets here to appear in your sidebar section Primary Sidebar."
+msgstr ""
+
+#: functions.php:553
+msgid "Secondary Widget Area"
+msgstr ""
+
+#: functions.php:557
+msgid "Add widgets here to appear in your sidebar section Secondary Sidebar."
+msgstr ""
+
+#: functions.php:576
+msgid "Footer Column %1$s"
+msgstr ""
+
+#: functions.php:580
+msgid "Footer Widget %1$s Column."
+msgstr ""
+
+#: inc/404-error-page.php:113
+msgid "404 Error Page"
+msgstr ""
+
+#: inc/404-error-page.php:161
+msgid "Opps! Looks like the page is gone."
+msgstr ""
+
+#: inc/404-error-page.php:211
+msgid "The link is broken or the page has been moved. Try these pages instead:"
+msgstr ""
+
+#: inc/404-error-page.php:255
+#: inc/404-error-page.php:257
+msgid "Go To Home page"
+msgstr ""
+
+#: inc/template-helper.php:109
+msgid "&laquo;"
+msgstr ""
+
+#: inc/template-helper.php:111
+msgid "&raquo;"
+msgstr ""
+
+#: inc/woocommerce.php:237
+msgid "WooCommerce Widget Area"
+msgstr ""
+
+#: inc/woocommerce.php:241
+msgid "Add WooCommerce widgets here to appear in your sidebar section WooCommerce Sidebar."
+msgstr ""
+
+#: inc/comment-template-part.php:86
+msgid "Trackback:"
+msgstr ""
+
+#: inc/comment-template-part.php:86
+#: inc/comment-template-part.php:98
+#: template-parts/content-helper.php:889
+msgid "Edit"
+msgstr ""
+
+#: inc/comment-template-part.php:98
+msgid "Pingback:"
+msgstr ""
+
+#: inc/comment-template-part.php:199
+msgid " ago"
+msgstr ""
+
+#: inc/comment-template-part.php:218
+msgid "Reply"
+msgstr ""
+
+#: inc/comment-template-part.php:239
+msgid "Your comment is awaiting moderation."
+msgstr ""
+
+#: inc/page-header-banner.php:235
+msgid "Search : %1$s"
+msgstr ""
+
+#: inc/page-header-banner.php:251
+msgid "Error Page"
+msgstr ""
+
+#: inc/gutenberg-support.php:198
+msgid "WeddingDir - Default Color"
+msgstr ""
+
+#: inc/gutenberg-support.php:206
+msgid "WeddingDir - Primary Color"
+msgstr ""
+
+#: inc/gutenberg-support.php:214
+msgid "WeddingDir - Black Color"
+msgstr ""
+
+#: inc/gutenberg-support.php:222
+msgid "WeddingDir - Dark Gray Color"
+msgstr ""
+
+#: inc/gutenberg-support.php:230
+msgid "WeddingDir - Black Variant Color"
+msgstr ""
+
+#: inc/gutenberg-support.php:238
+msgid "WeddingDir - Teal Dark Color"
+msgstr ""
+
+#: inc/gutenberg-support.php:246
+msgid "WeddingDir - Light Gray Color"
+msgstr ""
+
+#: inc/gutenberg-support.php:414
+msgid "Heading H1"
+msgstr ""
+
+#: inc/gutenberg-support.php:420
+msgid "Heading H2"
+msgstr ""
+
+#: inc/gutenberg-support.php:426
+msgid "Heading H3"
+msgstr ""
+
+#: inc/gutenberg-support.php:432
+msgid "Heading H4"
+msgstr ""
+
+#: inc/gutenberg-support.php:438
+msgid "Heading H5"
+msgstr ""
+
+#: inc/gutenberg-support.php:444
+msgid "Heading H6"
+msgstr ""
+
+#: inc/gutenberg-support.php:450
+msgid "Paragraph P"
+msgstr ""
+
+#: inc/theme-header.php:569
+msgid "Brand Site Logo"
+msgstr ""
+
+#: inc/theme-intro/index.php:327
+msgid "<span class=\"theme-name\">%1$s Theme</span> <span class=\"theme-version\">(version %2$s)</span>"
+msgstr ""
+
+#: inc/theme-intro/index.php:351
+msgid "Theme Homepage"
+msgstr ""
+
+#: inc/theme-intro/index.php:368
+#: inc/theme-intro/index.php:457
+msgid "Theme Video Tutorial"
+msgstr ""
+
+#: inc/theme-intro/index.php:390
+msgid "Documentation and Support"
+msgstr ""
+
+#: inc/theme-intro/index.php:403
+msgid "Please check the theme documentation before using the theme. Support for %1$s Theme is provided in the official WordPress.org community support forum. "
+msgstr ""
+
+#: inc/theme-intro/index.php:426
+msgid "Documentation"
+msgstr ""
+
+#: inc/theme-intro/index.php:441
+msgid "Support Forum"
+msgstr ""
+
+#: inc/theme-intro/index.php:470
+msgid "Click the image below to open the video guide in a new browser tab."
+msgstr ""
+
+#: inc/theme-intro/index.php:499
+msgid "WeddingDir Theme Video Tutorial"
+msgstr ""
+
+#: inc/theme-intro/index.php:513
+msgid "Leave a Review"
+msgstr ""
+
+#: inc/theme-intro/index.php:532
+msgid "If you enjoy using WeddingDir Theme, please leave a review for it on WordPress.org. It encourages us to continue providing updates and support for it."
+msgstr ""
+
+#: inc/theme-intro/index.php:544
+msgid "Write a Review for WeddingDir"
+msgstr ""
+
+#: inc/theme-intro/index.php:564
+#: inc/theme-intro/index.php:608
+#: inc/theme-intro/index.php:936
+msgid "🔓 Upgrade to Pro"
+msgstr ""
+
+#: inc/theme-intro/index.php:575
+msgid "If you like the free version of %1$s Theme, you will love the PRO version!"
+msgstr ""
+
+#: inc/theme-intro/index.php:587
+msgid "You will be able to create an even more unique website using the additional functionalities and customization options available in the pro version."
+msgstr ""
+
+#: inc/theme-intro/index.php:625
+msgid "View Full List of Features"
+msgstr ""
+
+#: inc/theme-intro/index.php:668
+msgid "One Click Demo Import"
+msgstr ""
+
+#: inc/theme-intro/index.php:670
+msgid "Import demo content with predefined posts, pages and images for an easier start with the theme."
+msgstr ""
+
+#: inc/theme-intro/index.php:674
+msgid "Mailchimp integration"
+msgstr ""
+
+#: inc/theme-intro/index.php:676
+msgid "Seamless integration with Mailchimp to grow and foster a thriving community of subscribers"
+msgstr ""
+
+#: inc/theme-intro/index.php:680
+msgid "Couple Dashboard"
+msgstr ""
+
+#: inc/theme-intro/index.php:682
+msgid "A personalized dashboard where engaged couples can manage their wedding planning — including saved vendors, wishlist, checklist, reviews, and profile details — all in one intuitive interface."
+msgstr ""
+
+#: inc/theme-intro/index.php:686
+msgid "Checklist ( Todo )"
+msgstr ""
+
+#: inc/theme-intro/index.php:688
+msgid "An interactive wedding checklist that helps couples stay organized by tracking tasks, deadlines, and planning milestones — ensuring nothing is missed before the big day."
+msgstr ""
+
+#: inc/theme-intro/index.php:692
+msgid "Budget Calculator"
+msgstr ""
+
+#: inc/theme-intro/index.php:694
+msgid "A smart budgeting tool that allows couples to set, manage, and track their wedding expenses — helping them stay within budget and make informed decisions throughout the planning process."
+msgstr ""
+
+#: inc/theme-intro/index.php:698
+msgid "Wishlist"
+msgstr ""
+
+#: inc/theme-intro/index.php:700
+msgid "Couples can easily save and organize their favorite vendors and services in one place, making it simple to revisit, compare, and book them when ready."
+msgstr ""
+
+#: inc/theme-intro/index.php:704
+msgid "Guest Management"
+msgstr ""
+
+#: inc/theme-intro/index.php:706
+msgid "A streamlined system that helps couples manage their guest list, RSVPs, meal preferences, and seating arrangements — all from one convenient dashboard."
+msgstr ""
+
+#: inc/theme-intro/index.php:710
+msgid "Couple Reviews"
+msgstr ""
+
+#: inc/theme-intro/index.php:712
+msgid "Couples can share their experiences by rating and reviewing vendors they’ve worked with, helping future users make informed choices based on real feedback."
+msgstr ""
+
+#: inc/theme-intro/index.php:716
+msgid "Couple Wedding Website"
+msgstr ""
+
+#: inc/theme-intro/index.php:718
+msgid "Allows couples to create a personalized wedding website to share event details, photos, RSVP options, and important updates with their guests."
+msgstr ""
+
+#: inc/theme-intro/index.php:722
+msgid "Couple Profile"
+msgstr ""
+
+#: inc/theme-intro/index.php:724
+msgid "A dedicated space where couples can manage their personal information, wedding details, preferences, and settings to personalize their planning experience."
+msgstr ""
+
+#: inc/theme-intro/index.php:728
+msgid "Vendor Dashboard"
+msgstr ""
+
+#: inc/theme-intro/index.php:730
+msgid "A powerful control panel where vendors can manage their listings, request quote, profiles and client rating all in one easy-to-use interface."
+msgstr ""
+
+#: inc/theme-intro/index.php:734
+msgid "My Listings"
+msgstr ""
+
+#: inc/theme-intro/index.php:736
+msgid "Vendor created number of listings ( business profile ) display with list. vendor can easy to deactivated / delete / edit / asssign priority wise badge facility in this page."
+msgstr ""
+
+#: inc/theme-intro/index.php:740
+msgid "Add / Update Listing"
+msgstr ""
+
+#: inc/theme-intro/index.php:742
+msgid "Vendor can create business listing with more details so front end couple can easy to collect information for listing and request quote with hire on couple big day"
+msgstr ""
+
+#: inc/theme-intro/index.php:747
+msgid "Request Quote"
+msgstr ""
+
+#: inc/theme-intro/index.php:749
+msgid "An easy-to-use form where couples can send detailed service inquiries to vendors and receive personalized quotes directly through the platform."
+msgstr ""
+
+#: inc/theme-intro/index.php:753
+msgid "Vendor Reviews"
+msgstr ""
+
+#: inc/theme-intro/index.php:755
+msgid "A transparent review system where couples can leave feedback on vendors’ services, helping build trust and guide others in their decision-making."
+msgstr ""
+
+#: inc/theme-intro/index.php:759
+msgid "Invoice"
+msgstr ""
+
+#: inc/theme-intro/index.php:761
+msgid "Vendor purcahse the admin provided pricing paln wise generated invoice display in this page."
+msgstr ""
+
+#: inc/theme-intro/index.php:765
+msgid "Vendor Pay with PayPal"
+msgstr ""
+
+#: inc/theme-intro/index.php:767
+msgid "Enables vendors to make secure payments to the site using the PayPal payment gateway, ensuring fast and trusted transactions."
+msgstr ""
+
+#: inc/theme-intro/index.php:771
+msgid "Vendor Pay with Razorpay"
+msgstr ""
+
+#: inc/theme-intro/index.php:773
+msgid "Allows vendors to securely pay site fees using Razorpay’s reliable payment gateway, offering a smooth and convenient checkout experience."
+msgstr ""
+
+#: inc/theme-intro/index.php:777
+msgid "Vendor Pay with Stripe"
+msgstr ""
+
+#: inc/theme-intro/index.php:779
+msgid "Enables vendors to complete payments securely through Stripe’s trusted payment gateway, providing a seamless and hassle-free transaction process."
+msgstr ""
+
+#: inc/theme-intro/index.php:783
+msgid "Vendor Pay with PayFast"
+msgstr ""
+
+#: inc/theme-intro/index.php:785
+msgid "Allows vendors to securely process payments to the site using PayFast, a trusted payment gateway popular in South Africa, ensuring smooth and reliable transactions."
+msgstr ""
+
+#: inc/theme-intro/index.php:789
+msgid "Vendor Pay with PayStack"
+msgstr ""
+
+#: inc/theme-intro/index.php:791
+msgid "Enables vendors to make secure payments through PayStack, a leading payment gateway in Africa, ensuring quick and reliable transaction processing."
+msgstr ""
+
+#: inc/theme-intro/index.php:795
+msgid "Elementor Page Builder"
+msgstr ""
+
+#: inc/theme-intro/index.php:797
+msgid "Easily create and customize beautiful, responsive wedding websites with the drag-and-drop Elementor page builder—no coding required."
+msgstr ""
+
+#: inc/theme-intro/index.php:831
+msgid "Feature"
+msgstr ""
+
+#: inc/theme-intro/index.php:833
+msgid "Lite"
+msgstr ""
+
+#: inc/theme-intro/index.php:835
+msgid "PRO"
+msgstr ""
+
+#: inc/theme-intro/index.php:873
+msgid "Support"
+msgstr ""
+
+#: inc/theme-intro/index.php:886
+msgid "Nonpriority"
+msgstr ""
+
+#: inc/theme-intro/index.php:888
+msgid "Support is provided only in the WordPress.org community forums."
+msgstr ""
+
+#: inc/theme-intro/index.php:907
+msgid "Priority"
+msgstr ""
+
+#: inc/theme-intro/index.php:909
+msgid "Quick and friendly support is available via email"
+msgstr ""
+
+#: inc/theme-intro/index.php:1073
+msgid "Enjoying the %1$s Theme ? Unlock more customization options with the Pro version!"
+msgstr ""
+
+#: inc/theme-intro/index.php:1094
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: inc/theme-intro/index.php:1200
+msgid "🌟 WeddingDir Pro - Unlock Full Power!"
+msgstr ""
+
+#: inc/theme-intro/index.php:1231
+msgid "Compare Free vs Pro"
+msgstr ""
+
+#: inc/theme-intro/index.php:1270
+msgid "▶ Compare Free vs Pro Features"
+msgstr ""
+
+#: comments.php:51
+#: comments.php:117
+msgid "Comment navigation"
+msgstr ""
+
+#: comments.php:62
+#: comments.php:128
+msgid "&larr; Older Comments"
+msgstr ""
+
+#: comments.php:73
+#: comments.php:140
+msgid "Newer Comments &rarr;"
+msgstr ""
+
+#: comments.php:170
+msgid "Comments are closed."
+msgstr ""
+
+#: comments.php:186
+msgid "Leave a Comment"
+msgstr ""
+
+#: comments.php:192
+msgid "Leave a Reply to %s"
+msgstr ""
+
+#: comments.php:214
+msgid "Your Name"
+msgstr ""
+
+#: comments.php:231
+msgid "Your Email"
+msgstr ""
+
+#: comments.php:260
+msgid "Save my name, email, and website in this browser for the next time I comment."
+msgstr ""
+
+#: comments.php:279
+msgid "Comments"
+msgstr ""
+
+#: comments.php:292
+msgid "Post Your Comment"
+msgstr ""
+
+#: user-template/wedding-website.php:20
+msgid "couple wedding website"
+msgstr ""
+
+#: header.php:24
+msgid "Skip to content"
+msgstr ""
+
+#: template-parts/weddingdir-blog.php:73
+msgid "Blog Layout One"
+msgstr ""
+
+#: template-parts/weddingdir-blog.php:83
+msgid "Blog Layout Two"
+msgstr ""
+
+#: template-parts/content-helper.php:522
+msgid "Tags:"
+msgstr ""
+
+#: template-parts/content-helper.php:753
+#: page.php:54
+msgid "Next page"
+msgstr ""
+
+#: template-parts/content-helper.php:755
+#: page.php:56
+msgid "Previous page"
+msgstr ""
+
+#: template-parts/content-helper.php:838
+msgid "View all posts in %s"
+msgstr ""
+
+#: template-parts/content-helper.php:922
+msgid "Comment"
+msgstr ""
+
+#: template-parts/content-helper.php:950
+msgid "BY"
+msgstr ""
+
+#: template-parts/content-helper.php:2121
+msgid "Previous Post"
+msgstr ""
+
+#: template-parts/content-helper.php:2193
+msgid "Next Post"
+msgstr ""
+
+#: template-parts/content-helper.php:2273
+msgid "Read More"
+msgstr ""
+
+#: template-parts/no-result.php:13
+msgid "Nothing Found"
+msgstr ""
+
+#: template-parts/no-result.php:33
+msgid "Ready to publish your first post ?"
+msgstr ""
+
+#: template-parts/no-result.php:45
+msgid "Get started here."
+msgstr ""
+
+#: template-parts/no-result.php:60
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr ""
+
+#: template-parts/no-result.php:83
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr ""
+
+#: author-bio.php:109
+msgid "(AUTHOR)"
+msgstr ""
+
+#: author-bio.php:121
+msgid "View All Post"
+msgstr ""
+
+#: searchform.php:53
+msgid "Search"
+msgstr ""
+
